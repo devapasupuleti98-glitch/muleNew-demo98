@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:munit="http://www.mulesoft.org/schema/mule/munit" xmlns:munit-tools="http://www.mulesoft.org/schema/mule/munit-tools"
+	xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xsi:schemaLocation="
+		http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+		http://www.mulesoft.org/schema/mule/munit http://www.mulesoft.org/schema/mule/munit/current/mule-munit.xsd
+		http://www.mulesoft.org/schema/mule/munit-tools  http://www.mulesoft.org/schema/mule/munit-tools/current/mule-munit-tools.xsd">
+	<munit:config name="coupa-to-ultimo-test-suite.xml" />
+	<munit:test name="coupa-to-ultimo-test-suite-coupa-to-ultimoFlowTest" doc:id="65b68b66-9667-4718-b71a-fdc5243754d5" description="Test">
+		<munit:execution >
+			<flow-ref doc:name="Flow-ref to coupa-to-ultimoFlow" doc:id="6999d373-6bf8-4a86-9f6f-c95e7c410b82" name="coupa-to-ultimoFlow"/>
+		</munit:execution>
+	</munit:test>
+
+
+</mule>
